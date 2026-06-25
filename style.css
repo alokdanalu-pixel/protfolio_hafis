@@ -1,0 +1,506 @@
+/* ==========================================================================
+   RESET & BASE STYLES (Tema Gelap Maskulin)
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0f1115; /* Warna dasar hitam pekat modern */
+    color: #e0e6ed; /* Warna teks putih keabuan nyaman di mata */
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 85%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+/* Judul Section */
+.title {
+    text-align: center;
+    font-size: 2.2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 50px;
+    color: #ffffff;
+}
+
+.title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: linear-gradient(90deg, #00d2ff, #ff3838);
+    margin: 15px auto 0;
+    border-radius: 2px;
+}
+
+/* ==========================================================================
+   NAVBAR (HEADER)
+   ========================================================================== */
+header {
+    background-color: rgba(15, 17, 21, 0.95);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #ffffff;
+}
+
+.logo span {
+    color: #00d2ff; /* Warna aksen biru neon */
+}
+
+nav a {
+    margin-left: 25px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    color: #a0aec0;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #00d2ff;
+}
+
+/* ==========================================================================
+   HERO SECTION
+   ========================================================================== */
+.hero {
+    background: radial-gradient(circle at top right, #1a233a, #0f1115);
+    padding: 180px 0 100px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.hero-content img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #00d2ff;
+    box-shadow: 0 0 25px rgba(0, 210, 255, 0.2);
+    margin-bottom: 25px;
+}
+
+.hero h2 {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.hero h2 span {
+    background: linear-gradient(45deg, #00d2ff, #ff3838);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto 35px;
+    color: #a0aec0;
+}
+
+.btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #ff3838, #b31010); /* Merah gagah */
+    color: #ffffff;
+    padding: 12px 35px;
+    border-radius: 4px; /* Sudut tajam/semi kotak memberi kesan kuat */
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 15px rgba(255, 56, 56, 0.3);
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(255, 56, 56, 0.5);
+}
+
+/* ==========================================================================
+   ABOUT SECTION
+   ========================================================================== */
+.about {
+    padding: 100px 0;
+}
+
+.about-card {
+    background-color: #161a23;
+    padding: 40px;
+    border-radius: 8px;
+    border-left: 5px solid #00d2ff;
+    max-width: 800px;
+    margin: 0 auto;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.about-card p {
+    font-size: 1.1rem;
+    color: #cbd5e0;
+    text-align: justify;
+}
+
+/* ==========================================================================
+   HOBBY SECTION
+   ========================================================================== */
+.hobby {
+    padding: 100px 0;
+    background-color: #121620; /* Variasi warna dark navy */
+}
+
+.hobby-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.hobby-card {
+    background-color: #1a202c;
+    padding: 30px 20px;
+    border-radius: 8px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    transition: all 0.3s ease;
+}
+
+.hobby-card:hover {
+    transform: translateY(-8px);
+    border-color: #00d2ff;
+    box-shadow: 0 10px 25px rgba(0, 210, 255, 0.1);
+}
+
+.hobby-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.hobby-card h3 {
+    font-size: 1.3rem;
+    color: #ffffff;
+    margin-bottom: 12px;
+}
+
+.hobby-card p {
+    font-size: 0.9rem;
+    color: #a0aec0;
+}
+
+/* ==========================================================================
+   EDUCATION SECTION (Timeline Style)
+   ========================================================================== */
+.education {
+    padding: 100px 0;
+}
+
+.timeline {
+    max-width: 700px;
+    margin: 0 auto;
+    position: relative;
+    border-left: 3px solid #1a202c;
+    padding-left: 30px;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 40px;
+}
+
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.timeline-dot {
+    width: 16px;
+    height: 16px;
+    background-color: #ff3838;
+    position: absolute;
+    left: -39px;
+    top: 5px;
+    border-radius: 50%;
+    border: 3px solid #0f1115;
+}
+
+.timeline-content {
+    background-color: #161a23;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.timeline-content h3 {
+    font-size: 1.2rem;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+.timeline-content p {
+    font-size: 0.95rem;
+    color: #a0aec0;
+}
+
+/* ==========================================================================
+   QUOTE SECTION (Filosofis & Elegan)
+   ========================================================================== */
+.quote {
+    padding: 100px 0;
+    background: linear-gradient(rgba(15, 17, 21, 0.85), rgba(15, 17, 21, 0.85)), 
+                radial-gradient(circle, #243342 0%, #0f1115 100%);
+    text-align: center;
+}
+
+.quote-box {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.quote-text {
+    font-size: 1.5rem;
+    font-style: italic;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+.quote-author {
+    color: #ff3838;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+/* ==========================================================================
+   CONTACT SECTION
+   ========================================================================== */
+.contact {
+    padding: 100px 0;
+    background-color: #121620;
+}
+
+.contact-box {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    background-color: #1a202c;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.02);
+}
+
+.contact-icon {
+    font-size: 2rem;
+    margin-right: 20px;
+}
+
+.contact-item h4 {
+    font-size: 1.1rem;
+    color: #ffffff;
+}
+
+.contact-item p {
+    font-size: 0.95rem;
+    color: #00d2ff;
+}
+
+/* ==========================================================================
+   FOOTER
+   ========================================================================== */
+footer {
+    background-color: #090a0d;
+    color: #718096;
+    text-align: center;
+    padding: 25px 0;
+    font-size: 0.85rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.02);
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN (Media Queries)
+   ========================================================================== */
+@media (max-width: 768px) {
+    .nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    nav a {
+        margin: 0 10px;
+    }
+    
+    .hero {
+        padding: 180px 0 70px;
+    }
+    
+    .hero h2 {
+        font-size: 2.2rem;
+    }
+
+    .quote-text {
+        font-size: 1.2rem;
+    }
+}
+/* ==========================================================================
+   SECTION SKILLS - TATA LETAK & GRAFIK DIAGRAM PREMIUM
+   ========================================================================== */
+
+/* Spasi atas dan bawah untuk section Skills agar seimbang */
+.skills-section {
+    padding: 6rem 0;
+}
+
+/* Menggunakan CSS Grid modern untuk menyusun kartu skill secara responsif otomatis */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+/* Mengatur baris informasi teks di atas diagram (Nama Skill & Persentase) */
+.skill-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.8rem;
+    font-weight: 500;
+    font-size: 1.05rem;
+}
+
+/* Mengatur jarak antara ikon Font Awesome dengan teks nama skill */
+.skill-info i {
+    margin-right: 0.6rem;
+    font-size: 1.2rem;
+}
+
+/* Desain Wadah atau Jalur Diagram (Track Progress) */
+.progress-bar {
+    width: 100%;
+    height: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+/* Desain Batang Grafik/Isi Persentase (Glassmorphism + Gradient) */
+.progress {
+    height: 100%;
+    /* Gradasi premium dari warna Cyan ke Ungu sesuai tema futuristik */
+    background: linear-gradient(90deg, var(--primary, #38BDF8), var(--secondary, #A855F7));
+    border-radius: 20px;
+    
+    /* Kondisi awal sebelum di-scroll atau sebelum class .active aktif */
+    width: 0;
+    /* Efek transisi halus selama 1.5 detik saat grafik memanjang */
+    transition: width 1.5s cubic-bezier(0.1, 1, 0.1, 1);
+}
+
+/* Mengaktifkan animasi memanjang saat JavaScript memberikan class .active pada section */
+.reveal.active .progress {
+    width: var(--width);
+}
+
+/* ==========================================================================
+   FIXED: SECTION SKILLS PREMIUM LAYOUT (ANTI-KOSONG)
+   ========================================================================== */
+
+.skills-section {
+    padding: 6rem 0;
+    position: relative;
+    z-index: 5;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.skill-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.8rem;
+    font-weight: 600;
+    font-size: 1.05rem;
+    color: #F8FAFC;
+}
+
+.skill-info i {
+    margin-right: 0.6rem;
+    font-size: 1.25rem;
+}
+
+/* Wadah Utama Bar Abu-abu (Track) */
+.progress-bar {
+    width: 100%;
+    height: 12px; /* Tebal bar agar gradasi terlihat jelas */
+    background: rgba(30, 41, 59, 0.8) !important; /* Warna dasar abu-abu gelap */
+    border-radius: 30px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Batang Pengisi yang Berwarna (Mewarnai Persentase) */
+.progress {
+    height: 100% !important; /* WAJIB 100% agar memenuhi tinggi wadah abu-abu */
+    display: block !important;
+    border-radius: 30px;
+    /* Warna gradasi neon futuristik dari Cyan ke Ungu */
+    background: linear-gradient(90deg, #38BDF8 0%, #A855F7 100%) !important;
+    box-shadow: 0 0 10px rgba(56, 189, 248, 0.5); /* Efek kilau neon */
+}
+
+/* Penentu Lebar Persentase Secara Absolut */
+.p-95 {
+    width: 95% !important;
+}
+
+.p-90 {
+    width: 90% !important;
+}
+
+/* Pewarnaan Ikon Logo */
+.text-blue { color: #38bdf8 !important; }
+.text-orange { color: #f06529 !important; }
+.text-cyan { color: #2965f1 !important; }
+.text-green { color: #107c41 !important; }
+.text-blue-word { color: #1b5ebe !important; }
